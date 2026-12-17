@@ -1,0 +1,31 @@
+/* スクロールに合わせた控えめなフェード */
+.motion-pending {
+  opacity: 0;
+  translate: 0 14px;
+}
+
+.motion-visible {
+  opacity: 1;
+  translate: 0 0;
+  transition: opacity .55s ease-out, translate .55s ease-out;
+  transition-delay: var(--motion-delay, 0ms);
+}
+
+.motion-enter {
+  animation: site-motion-enter .55s ease-out both;
+  animation-delay: var(--motion-delay, 0ms);
+}
+
+@keyframes site-motion-enter {
+  from { opacity: 0; translate: 0 14px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-pending, .motion-visible, .motion-enter {
+    opacity: 1;
+    translate: none;
+    animation: none;
+    transition: none;
+  }
+}

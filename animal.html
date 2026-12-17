@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="こはるの里で家族を待っている犬猫のプロフィールをご紹介します。">
+  <title>プロフィール | こはるの里</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="fonts/GenJyuuGothicX-P-Regular.css">
+  <link rel="stylesheet" href="fonts/GenJyuuGothicX-P-Bold.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="list-features.css">
+  <link rel="stylesheet" href="animal.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="list.js" defer></script>
+  <script src="animal-page.js" defer></script>
+  <link rel="stylesheet" href="treat-ad.css">
+  <script src="treat-ad.js" defer></script>
+  <link rel="stylesheet" href="site-motion.css">
+  <script src="site-motion.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-logo">
+      <a href="top.html"><img src="images/こはるの里 ほっこり犬猫ロゴ 1.png" alt="こはるの里 ロゴ"></a>
+      <div class="header-title">
+        <h1>こはるの里</h1>
+        <p>犬猫の保護・譲渡・里親探し</p>
+      </div>
+    </div>
+    <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="headerNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="header-nav" id="headerNav" aria-label="メインナビゲーション">
+      <a href="top.html">ホーム</a>
+      <a href="list.html">保護犬猫一覧</a>
+      <a href="top.html#support">支援について</a>
+      <a href="company.html">団体概要</a>
+      <a href="form.html">お問合せ・申し込み</a>
+      <a href="question.html">よくある質問</a>
+    </nav>
+  </header>
+
+  <main class="profile-main" id="profileMain">
+    <nav class="profile-breadcrumb" aria-label="パンくずリスト">
+      <a href="list.html">犬猫一覧</a>
+      <span aria-hidden="true">&gt;</span>
+      <span id="profileBreadcrumb">プロフィール</span>
+    </nav>
+
+    <div class="animal-profile" id="profileContent">
+      <section class="ap-overview" aria-labelledby="profileName">
+        <div class="ap-photo-gallery">
+          <div class="ap-photo-wrap"><img class="ap-photo" id="profilePhoto" src="" alt=""></div>
+          <div class="ap-photo-thumbnails" id="profileThumbnails" role="group" aria-label="プロフィール写真の切り替え" hidden></div>
+        </div>
+        <div class="ap-details">
+          <div class="ap-heading">
+            <div class="ap-intro">
+              <span class="ap-status">里親募集中</span>
+              <h1 class="ap-name" id="profileName"></h1>
+              <p class="ap-description" id="profileDescription"></p>
+            </div>
+            <aside class="ap-treat" aria-label="応援のご案内">
+              <h2>この子におやつをあげますか？</h2>
+              <div class="ap-treat-actions">
+                <img id="dogTreat" src="images/Dogfood.png" alt="犬用おやつ">
+                <a data-treat-ad href="top.html#support" class="ap-treat-button">おやつをあげる</a>
+                <img id="catTreat" src="images/Catfood.png" alt="猫用おやつ">
+              </div>
+            </aside>
+          </div>
+          <div class="ap-facts" id="profileTags"></div>
+        </div>
+      </section>
+
+      <section class="ap-info ap-basic" aria-labelledby="basicTitle">
+        <h2 class="ap-section-title" id="basicTitle"><img id="basicIcon" src="images/profile-cat-head.svg" alt="">基本情報</h2>
+        <div class="ap-table-wrap"><table class="ap-table" id="basicTable"></table></div>
+      </section>
+
+      <section class="ap-info ap-daily" aria-labelledby="dailyTitle">
+        <h2 class="ap-section-title" id="dailyTitle"><img src="images/pawpad.png" alt="">性格・日常</h2>
+        <div class="ap-table-wrap"><table class="ap-table" id="dailyTable"></table></div>
+      </section>
+
+      <section class="ap-conditions" id="adoptionConditions" aria-labelledby="conditionsTitle">
+        <h2 class="ap-section-title" id="conditionsTitle"><img src="images/profile-house.svg" alt="">譲渡条件</h2>
+        <div class="ap-condition-copy" id="conditionsCopy"></div>
+      </section>
+
+      <section class="ap-fees" aria-labelledby="feeTitle">
+        <h2 class="ap-section-title" id="feeTitle"><img src="images/profile-sprout.svg" alt="">お迎え費用</h2>
+        <div class="ap-fee-card">
+          <p class="ap-fee-total" id="feeAmount"></p>
+          <div class="ap-fee-rows" id="feeBreakdown"></div>
+        </div>
+        <div class="ap-fee-note">
+          <p>譲渡費用には、保護期間中に実施した医療処置などの費用が含まれます。<br>避妊・去勢手術など、別途費用が必要となる場合がございます。</p>
+          <p>詳しい費用については、お問い合わせください。</p>
+        </div>
+      </section>
+
+      <section class="ap-cta" aria-labelledby="ctaTitle">
+        <img class="ap-cta-photo" id="ctaPhoto" src="" alt="">
+        <div class="ap-cta-copy">
+          <h2 id="ctaTitle"></h2>
+          <p id="ctaDescription"></p>
+          <a href="form.html" class="ap-cta-button"><span>里親になるために</span><strong>応募する / 相談する</strong></a>
+        </div>
+      </section>
+    </div>
+
+    <section class="profile-not-found" id="profileNotFound" hidden>
+      <h1>プロフィールが見つかりませんでした</h1>
+      <p>犬猫一覧から、気になる子のプロフィールをご覧ください。</p>
+      <a href="list.html" class="cta-button">犬猫一覧へ戻る</a>
+    </section>
+  </main>
+
+  <section class="hero" id="support" aria-label="支援のご案内">
+    <div class="hero-inner">
+      <h2 class="hero-title">支援でつながる、<br>いのちの未来。</h2>
+      <div class="hero-balloon">無料でできる支援もあるよ</div>
+      <a href="top.html#support" class="hero-button">今すぐ支援する <span>→</span></a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="top.html" class="footer-logo"><img src="images/こはるの里 ほっこり犬猫ロゴ 1.png" alt="こはるの里"></a>
+        <div class="footer-brand-name">
+          <span class="brand-title">こはるの里</span>
+          <span class="brand-subtitle">犬猫の保護・譲渡・里親探し</span>
+        </div>
+        <div class="footer-address">特定非営利活動法人 こはるの里<br>〒123-4567 東京都多摩市○○1-2-3</div>
+      </div>
+      <nav class="footer-menu" aria-label="里親・支援メニュー">
+        <ul>
+          <li><a href="list.html">保護犬・猫</a></li>
+          <li><a href="list.html">里親になる</a></li>
+          <li><a href="top.html#support">支援する</a></li>
+          <li><a href="company.html#volunteer">ボランティア</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-menu" aria-label="団体情報メニュー">
+        <ul>
+          <li><a href="company.html#basic-information">活動について</a></li>
+          <li><a href="blog.html">ブログ</a></li><li><a href="question.html">よくある質問</a></li>
+          <li><a href="form.html">お問い合わせ</a></li>
+          <li><a href="info.html">プライバシーポリシー</a></li>
+        </ul>
+      </nav>
+      <div class="footer-sns">
+        <a href="#" aria-label="Instagram" class="sns-icon"><img src="images/instgram-icon.png" alt=""></a>
+        <a href="#" aria-label="X" class="sns-icon"><img src="images/X-icon.png" alt=""></a>
+        <a href="#" aria-label="YouTube" class="sns-icon"><img src="images/Youtube-icon.png" alt=""></a>
+      </div>
+    </div>
+    <div class="footer-copyright">© 2026 こはるの里 All rights reserved</div>
+  </footer>
+  <script src="back-to-top.js"></script>
+</body>
+</html>
+

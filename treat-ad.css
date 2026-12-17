@@ -1,0 +1,152 @@
+/* おやつ応援広告 */
+.treat-ad-dialog {
+  width: min(460px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 0;
+  border: 0;
+  border-radius: 24px;
+  background: #fffdf5;
+  color: #514535;
+  box-shadow: 0 12px 48px #0003;
+  overflow: auto;
+  font-family: "GenJyuuGothicXP", sans-serif;
+}
+
+.treat-ad-dialog::backdrop { background: #29241db3; }
+.treat-ad-dialog [hidden] { display: none !important; }
+
+.treat-ad-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+}
+
+.treat-ad-header h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.treat-ad-dialog button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.treat-ad-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #ede9df;
+  color: #514535;
+  font-size: 24px !important;
+}
+
+.treat-ad-video {
+  display: block;
+  width: 100%;
+  height: min(56vh, 540px);
+  background: #211e19;
+  object-fit: contain;
+}
+
+.treat-ad-controls { padding: 14px 18px 18px; }
+.treat-ad-track {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e4e1d7;
+}
+.treat-ad-progress {
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: #55a64d;
+}
+.treat-ad-countdown {
+  margin: 8px 0 12px;
+  color: #746651;
+  font-size: 14px;
+}
+.treat-ad-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.treat-ad-actions button,
+.treat-ad-retry,
+.treat-ad-done {
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: #ede9df;
+  color: #514535;
+  font-size: 14px;
+  font-weight: 700;
+}
+.treat-ad-actions .treat-ad-skip,
+.treat-ad-done {
+  background: #55a64d;
+  color: #fff;
+}
+.treat-ad-skip { margin-left: auto; }
+.treat-ad-error { margin-top: 12px; line-height: 1.6; }
+.treat-ad-finish {
+  padding: 36px 22px;
+  text-align: center;
+}
+.treat-ad-heart {
+  display: block;
+  margin-bottom: 12px;
+  color: #eb795f;
+  font-size: 48px;
+}
+.treat-ad-finish h2 {
+  margin: 0 0 10px;
+  font-size: clamp(20px, 4vw, 26px);
+  line-height: 1.4;
+}
+.treat-ad-finish p { line-height: 1.6; }
+.treat-ad-done { margin-top: 20px; }
+.treat-ad-dialog button:focus-visible {
+  outline: 3px solid #806844;
+  outline-offset: 3px;
+}
+
+/* おやつボタンに合わせて缶詰を揺らす */
+@keyframes treat-can-wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(-9deg); }
+  40% { transform: rotate(7deg); }
+  60% { transform: rotate(-5deg); }
+  80% { transform: rotate(3deg); }
+}
+
+.ap-treat-actions img {
+  transform-origin: 50% 85%;
+}
+
+.ap-treat-actions:has(.ap-treat-button:hover) img,
+.ap-treat-actions:has(.ap-treat-button:focus-visible) img {
+  animation: treat-can-wiggle .75s ease-in-out infinite;
+}
+
+.ap-treat-actions:has(.ap-treat-button:hover) #catTreat,
+.ap-treat-actions:has(.ap-treat-button:focus-visible) #catTreat {
+  animation-delay: .12s;
+}
+
+.treat-button-area:has(.treat-button:hover) img,
+.treat-button-area:has(.treat-button:focus-visible) img {
+  transform-origin: 50% 85%;
+  animation: treat-can-wiggle .75s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ap-treat-actions:has(.ap-treat-button:hover) img,
+  .ap-treat-actions:has(.ap-treat-button:focus-visible) img,
+  .treat-button-area:has(.treat-button:hover) img,
+  .treat-button-area:has(.treat-button:focus-visible) img {
+    animation: none;
+  }
+}

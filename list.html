@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="こはるの里で新しい家族を待っている犬猫をご紹介します。">
+  <title>犬猫一覧 | こはるの里</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="fonts/GenJyuuGothicX-P-Regular.css">
+  <link rel="stylesheet" href="fonts/GenJyuuGothicX-P-Bold.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="list-features.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="list.js" defer></script>
+  <link rel="stylesheet" href="site-motion.css">
+  <script src="site-motion.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-logo">
+      <a href="top.html"><img src="images/こはるの里 ほっこり犬猫ロゴ 1.png" alt="こはるの里 ロゴ"></a>
+      <div class="header-title">
+        <h1>こはるの里</h1>
+        <p>犬猫の保護・譲渡・里親探し</p>
+      </div>
+    </div>
+    <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="headerNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="header-nav" id="headerNav" aria-label="メインナビゲーション">
+      <a href="top.html">ホーム</a>
+      <a href="list.html">保護犬猫一覧</a>
+      <a href="top.html#support">支援について</a>
+      <a href="company.html">団体概要</a>
+      <a href="form.html">お問合せ・申し込み</a>
+      <a href="question.html">よくある質問</a>
+    </nav>
+  </header>
+
+  <main>
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="top.html">TOP</a><span aria-hidden="true">＞</span><span>犬猫一覧</span>
+    </nav>
+
+    <section class="filter-area" aria-label="犬猫を絞り込む">
+      <div class="filter-container">
+        <p class="filter-title">絞り込み条件：</p>
+        <div class="filter-list">
+          <label class="visually-hidden" for="type">種類</label>
+          <select class="filter-button" id="type"><option value="">種類</option><option value="cat">猫</option><option value="dog">犬</option></select>
+          <label class="visually-hidden" for="gender">性別</label>
+          <select class="filter-button" id="gender"><option value="">性別</option><option value="♀">女の子</option><option value="♂">男の子</option></select>
+          <label class="visually-hidden" for="size">大きさ</label>
+          <select class="filter-button" id="size"><option value="">大きさ</option><option value="small">小型</option><option value="medium">中型</option><option value="large">大型</option></select>
+          <label class="visually-hidden" for="breed">品種</label>
+          <select class="filter-button" id="breed"><option value="">品種</option><option value="mixed">雑種・ミックス</option><option value="purebred">純血種</option><option value="toy-poodle">トイプードル</option><option value="shiba">柴犬</option><option value="border-collie">ボーダーコリー</option></select>
+          <label class="visually-hidden" for="color">毛色・柄</label>
+          <select class="filter-button" id="color"><option value="">毛色</option><option value="white">白系</option><option value="brown">茶系</option><option value="black">黒系</option><option value="white-brown">白・茶</option></select>
+          <label class="visually-hidden" for="personality">性格</label>
+          <select class="filter-button" id="personality"><option value="">性格</option><option value="gentle">おとなしい</option><option value="calm">おっとり系</option><option value="active">活発</option><option value="shy">人見知り</option></select>
+
+        </div>
+      </div>
+      <details class="filter-more">
+        <summary>詳細条件を表示</summary>
+        <div class="filter-list filter-more-list">
+          <label class="visually-hidden" for="coatLength">毛の長さ</label>
+          <select class="filter-button" id="coatLength"><option value="">毛の長さ</option><option value="short">短毛</option><option value="medium">中毛</option><option value="long">長毛</option></select>
+          <label class="visually-hidden" for="social">人馴れ</label>
+          <select class="filter-button" id="social"><option value="">人馴れ</option><option value="friendly">人が好き</option><option value="slow">ゆっくり慣れる</option><option value="shy">人見知り</option></select>
+          <label class="visually-hidden" for="environment">譲渡条件</label>
+          <select class="filter-button" id="environment"><option value="">譲渡条件</option><option value="single">一人暮らし可</option><option value="family">家族向け</option><option value="short-home">お留守番が短いご家庭</option></select>
+          <label class="visually-hidden" for="residentDog">先住犬との暮らし</label>
+          <select class="filter-button" id="residentDog"><option value="">先住犬との暮らし</option><option value="yes">同居できる</option><option value="consult">要相談</option><option value="no">同居は難しい</option></select>
+          <label class="visually-hidden" for="residentCat">先住猫との暮らし</label>
+          <select class="filter-button" id="residentCat"><option value="">先住猫との暮らし</option><option value="yes">同居できる</option><option value="consult">要相談</option><option value="no">同居は難しい</option></select>
+          <div class="cat-pattern-filter" id="catPatternFilter" hidden>
+            <label class="visually-hidden" for="catPattern">猫の毛柄</label>
+            <select class="filter-button" id="catPattern"><option value="">猫の毛柄</option><option value="tabby">キジトラ</option><option value="tabby-white">キジ白</option><option value="orange-tabby-white">茶トラ白</option><option value="black-white">黒白</option><option value="black">黒猫</option><option value="calico">三毛</option><option value="tortoiseshell">サビ</option></select>
+          </div>
+        </div>
+      </details>
+      <div class="age-filter">
+        <div class="age-range-row">
+          <label class="age-title" for="ageMinSlider">年齢条件：</label>
+          <div class="age-slider-area">
+            <div class="slider-wrapper">
+              <div class="slider-track" aria-hidden="true"><span class="slider-range-fill" id="ageRangeFill"></span></div>
+              <output class="age-bubble" id="ageMinBubble" for="ageMinSlider">1ヶ月</output>
+              <output class="age-bubble" id="ageMaxBubble" for="ageMaxSlider">20歳</output>
+              <input class="age-range-input" type="range" id="ageMinSlider" min="1" max="240" value="1" aria-label="表示する年齢の下限">
+              <input class="age-range-input" type="range" id="ageMaxSlider" min="1" max="240" value="240" aria-label="表示する年齢の上限">
+            </div>
+          </div>
+        </div>
+        <label class="age-any" for="ageAny"><input type="checkbox" id="ageAny">年齢を問わない</label>
+      </div>
+      <div class="filter-footer">
+        <p class="filter-result" id="resultCount" aria-live="polite"></p>
+        <button class="filter-clear" id="clearFilters" type="button">条件をクリア</button>
+      </div>
+    </section>
+
+    <section class="adoption-section" aria-label="里親募集中の犬猫">
+      <div class="adoption-list" id="adoptionList" aria-live="polite"></div>
+      <p class="no-results" id="noResults" hidden>条件に該当する犬猫が見つかりませんでした。</p>
+    </section>
+  </main>
+
+  <section class="hero" id="support" aria-label="支援のご案内">
+    <div class="hero-inner">
+      <h2 class="hero-title">支援でつながる、<br>いのちの未来。</h2>
+      <div class="hero-balloon">無料でできる支援もあるよ</div>
+      <a href="top.html#support" class="hero-button">今すぐ支援する <span>→</span></a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="top.html" class="footer-logo"><img src="images/こはるの里 ほっこり犬猫ロゴ 1.png" alt="こはるの里"></a>
+        <div class="footer-brand-name">
+          <span class="brand-title">こはるの里</span>
+          <span class="brand-subtitle">犬猫の保護・譲渡・里親探し</span>
+        </div>
+        <div class="footer-address">特定非営利活動法人 こはるの里<br>〒123-4567 東京都多摩市○○1-2-3</div>
+      </div>
+      <nav class="footer-menu" aria-label="里親・支援メニュー">
+        <ul>
+          <li><a href="list.html">保護犬・猫</a></li>
+          <li><a href="list.html">里親になる</a></li>
+          <li><a href="top.html#support">支援する</a></li>
+          <li><a href="company.html#volunteer">ボランティア</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-menu" aria-label="団体情報メニュー">
+        <ul>
+          <li><a href="company.html#basic-information">活動について</a></li>
+          <li><a href="blog.html">ブログ</a></li><li><a href="question.html">よくある質問</a></li>
+          <li><a href="form.html">お問い合わせ</a></li>
+          <li><a href="info.html">プライバシーポリシー</a></li>
+        </ul>
+      </nav>
+      <div class="footer-sns">
+        <a href="#" aria-label="Instagram" class="sns-icon">
+          <img src="images/instgram-icon.png" alt="">
+        </a>
+        <a href="#" aria-label="X" class="sns-icon sns-x">
+          <img src="images/X-icon.png" alt="">
+        </a>
+        <a href="#" aria-label="YouTube" class="sns-icon">
+          <img src="images/Youtube-icon.png" alt="">
+        </a>
+      </div>
+    </div>
+    <div class="footer-copyright">© 2026 こはるの里 All rights reserved</div>
+  </footer>
+  <script src="back-to-top.js"></script>
+</body>
+</html>
+
