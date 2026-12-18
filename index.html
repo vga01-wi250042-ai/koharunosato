@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>トップ | こはるの里</title>
+
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="images/こはるの里 ほっこり犬猫ロゴ 1.png">
+  <script src="site-menu.js" defer></script>
+  <link rel="stylesheet" href="treat-ad.css">
+  <script src="treat-ad.js" defer></script>
+  <link rel="stylesheet" href="site-motion.css">
+  <script src="site-motion.js" defer></script>
+</head>
+
+<body class="top-page">
+<header class="header">
+
+  <!-- 左側：ロゴとサイト名 -->
+  <div class="header-logo">
+    <img src="images/こはるの里 ほっこり犬猫ロゴ 1.png" alt="こはるの里 ロゴ">
+
+    <div class="header-title">
+      <h1>こはるの里</h1>
+      <p>犬猫の保護・譲渡・里親探し</p>
+    </div>
+  </div>
+
+  <!-- 右側：ナビゲーション -->
+    <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="headerNav">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="header-nav" id="headerNav" aria-label="メインナビゲーション">
+    <a href="top.html">ホーム</a>
+    <a href="list.html">保護犬猫一覧</a>
+    <a href="top.html#support">支援について</a>
+    <a href="blog.html">ブログ</a>
+    <a href="company.html">団体概要</a>
+    <a href="form.html">お問合せ・申し込み</a>
+    <a href="question.html">よくある質問</a>
+  </nav>
+
+</header>
+
+
+<!-- メインビジュアル -->
+<main>
+
+  <section class="main-visual">
+
+    <!-- 背景画像 -->
+    <img
+      class="main-visual-img"
+      src="images/top-image-cut.png"
+      alt="保護犬と保護猫"
+    >
+
+    <!-- 左側のキャッチコピー -->
+    <div class="main-copy">
+      <h2>
+        もう一度、安心して<br>
+        暮らせる場所へ
+      </h2>
+
+      <div class="main-buttons">
+        <a href="list.html" class="btn btn-family">
+          里親になる →
+        </a>
+
+        <a href="#support"  class="btn btn-support">
+          支援する →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 実績カード -->
+  <section class="stats-card">
+
+    <div class="stats-item">
+      <img class="stats-icon-dog" src="images/dogcat.png" alt="犬猫">
+      <p>
+        年間保護<br>
+        <strong>約１００頭</strong>
+      </p>
+    </div>
+
+    <div class="stats-item">
+      <img class="stats-icon" src="images/pawpad.png" alt="肉球">
+      <p>
+        譲渡<br>
+        <strong>約５０頭</strong>
+      </p>
+    </div>
+
+    <div class="stats-item">
+      <img class="stats-icon" src="images/people.png" alt="人">
+      <p>
+        支援者数<br>
+        <strong>約４０名</strong>
+      </p>
+    </div>
+    </section>
+  </main>
+
+
+
+
+<section class="adoption-section">
+<div class="adoption-header">
+    <div class="adoption-heading">
+      <span class="adoption-en">ADOPTION</span>
+      <h2>家族を待っている子たち</h2>
+      <p>
+        新しい家族との出会いを待っている犬や猫たちがたくさんいます。<br>
+        それぞれの個性やペースに寄り添いながら、幸せなご縁につなげていきます。
+      </p>
+    </div>
+
+    <a href="list.html" class="adoption-more">すべて見る →</a>
+  </div>
+
+  <div class="adoption-list">
+
+    <!-- 1匹目 -->
+    <div class="adoption-item">
+      <img src="images/azuki.png" alt="あずき">
+
+      <div class="adoption-card">
+        <span class="adoption-label">里親募集中</span>
+        <h3>あずき</h3>
+        <p>犬・雑種 ｜ 推定９才 ｜ ♀</p>
+        <a href="animal.html?id=azuki" class="adoption-button">この子を見る →</a>
+      </div>
+    </div>
+
+    <!-- 2匹目 -->
+    <div class="adoption-item">
+      <img src="images/mugi.png" alt="むぎ">
+
+      <div class="adoption-card">
+        <span class="adoption-label">里親募集中</span>
+        <h3>むぎ</h3>
+        <p>猫・雑種 ｜ 推定２か月 ｜ ♀</p>
+        <a href="animal.html?id=mugi" class="adoption-button">この子を見る →</a>
+      </div>
+    </div>
+
+    <!-- 3匹目 -->
+    <div class="adoption-item">
+      <img src="images/kotaro.png" alt="こたろう">
+
+      <div class="adoption-card">
+        <span class="adoption-label">里親募集中</span>
+        <h3>こたろう</h3>
+        <p>犬・雑種 ｜ 推定１才 ｜ ♂</p>
+        <a href="animal.html?id=kotaro" class="adoption-button">この子を見る →</a>
+      </div>
+    </div>
+</div>
+</section>
+
+<section class="blog-section" id="blog">
+  <div class="blog-section-inner">
+    <div class="blog-section-heading">
+      <div><span class="blog-section-en">BLOG</span><h2>こはるの里だより</h2><p>保護犬・保護猫たちのことや、里親になるための情報をお届けします。</p></div>
+      <a class="blog-section-more" href="blog.html">ブログを読む <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="blog-section-cards">
+      <a class="blog-section-card" href="blog-life.html"><img src="images/blog-life.png" alt="犬と猫が寄り添っている様子"><span class="blog-section-tag">保護犬・保護猫</span><h3>一匹ずつのペースを大切に</h3><p>新しい環境に慣れるまで、その子の様子を見守るために。</p></a>
+      <a class="blog-section-card" href="blog-adoption.html"><img src="images/blog-adoption.png" alt="猫を優しくなでる様子"><span class="blog-section-tag">里親について</span><h3>家族に迎える前に考えたいこと</h3><p>お迎え前にご家族で話し合っておきたいポイント。</p></a>
+      <a class="blog-section-card" href="blog-support.html"><img src="images/blog-support.png" alt="保護犬とふれあうボランティア"><span class="blog-section-tag">活動・支援</span><h3>いろいろな形でできる応援</h3><p>里親になること以外にもある活動への関わり方。</p></a>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="support-section"id="support">
+
+  <!-- 見出し -->
+  <div class="support-header">
+    <span class="support-en">SUPPORT</span>
+    <h2>あなたの力が、次の一歩になる。</h2>
+    <p>
+      こはるの里の活動は、みなさまのご支援によって支えられています。それぞれのかたちで、犬や猫たちの未来をつくる力になります。
+    </p>
+  </div>
+
+  <!-- 支援カード一覧 -->
+  <div class="support-list">
+
+    <!-- 里親になる -->
+    <div class="support-item">
+      <img src="images/satooya.png" alt="猫をなでる様子">
+
+      <div class="support-card">
+        <a href="list.html" class="support-button green">
+          <img class="support-button-icon" src="images/house-icon.png" alt="">
+          里親になる →
+        </a>
+      </div>
+    </div>
+
+    <!-- おやつをあげる -->
+    <div class="support-item">
+      <img src="images/oyatu.png" alt="犬と猫">
+
+      <div class="support-card">
+        <a data-treat-ad href="list.html" class="support-button orange">
+          <img class="support-button-icon" src="images/oyatu-icon.png" alt="">
+          おやつをあげる →
+        </a>
+      </div>
+    </div>
+
+    <!-- ボランティアに参加 -->
+    <div class="support-item">
+      <img src="images/volunteer.png" alt="犬とふれあうボランティア">
+
+      <div class="support-card">
+        <a href="company.html#volunteer" class="support-button green">
+          <img class="support-button-icon" src="images/people-icon.png" alt="">
+          ボランティアに参加 →
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<section class="about-section">
+
+  <!-- 左側：写真 -->
+  <div class="about-image">
+    <img src="images/koharunoSATOneko.png" alt="窓辺でくつろぐ猫">
+  </div>
+
+  <!-- 右側：紹介文 -->
+  <div class="about-content">
+
+    <span class="about-en">ABOUT</span>
+
+    <h2>こはるの里について</h2>
+
+    <p>
+      こはるの里は、行き場を失った犬や猫を保護し、<br>
+      新しい家族との出会いをつなぐ保護団体です。
+    </p>
+
+    <a href="company.html" class="about-button">
+      もっと見る →
+    </a>
+
+  </div>
+
+</section>
+
+
+
+
+
+  <section class="hero">
+  <div class="hero-inner">
+
+    <!-- キャッチコピー -->
+    <h1 class="hero-title">
+      支援でつながる、<br>
+      いのちの未来。
+    </h1>
+
+    <!-- 吹き出し -->
+    <div class="hero-balloon">
+      無料でできる支援もあるよ
+    </div>
+
+    <!-- 支援ボタン -->
+    <a href="top.html#support" class="hero-button">
+      今すぐ支援する <span>→</span>
+    </a>
+
+  </div>
+</section>
+<footer class="site-footer">
+
+  <div class="footer-inner">
+
+    <!-- 団体情報・ロゴ -->
+    <div class="footer-brand">
+      <a href="/" class="footer-logo">
+        <img src="images/こはるの里 ほっこり犬猫ロゴ 1.png" alt="こはるの里">
+      </a>
+
+      <div class="footer-brand-name">
+        <span class="brand-title">こはるの里</span>
+        <span class="brand-subtitle">犬猫の保護・譲渡・里親探し</span>
+      </div>
+
+      <div class="footer-address">
+        特定非営利活動法人 こはるの里<br>
+        〒123-4567 東京都多摩市○○1-2-3
+      </div>
+    </div>
+
+    <!-- リンクメニュー① -->
+    <nav class="footer-menu">
+      <ul>
+        <li><a href="list.html">保護犬・猫</a></li>
+        <li><a href="form.html">里親になる</a></li>
+        <li><a href="top.html#support">支援する</a></li>
+        <li><a href="company.html#volunteer">ボランティア</a></li>
+      </ul>
+    </nav>
+
+    <!-- リンクメニュー② -->
+    <nav class="footer-menu">
+      <ul>
+        <li><a href="company.html#basic-information">活動について</a></li>
+        <li><a href="blog.html">ブログ</a></li><li><a href="question.html">よくある質問</a></li>
+        <li><a href="form.html">お問い合わせ</a></li>
+        <li><a href="info.html">プライバシーポリシー</a></li>
+      </ul>
+    </nav>
+
+    <!-- SNS -->
+        <div class="footer-sns">
+      <a href="#" aria-label="Instagram" class="sns-icon">
+        <img src="images/instgram-icon.png" alt="">
+      </a>
+      <a href="#" aria-label="X" class="sns-icon sns-x">
+        <img src="images/X-icon.png" alt="">
+      </a>
+      <a href="#" aria-label="YouTube" class="sns-icon">
+        <img src="images/Youtube-icon.png" alt="">
+      </a>
+    </div>
+
+  </div>
+
+  <!-- コピーライト -->
+  <div class="footer-copyright">
+    © 2026 こはるの里 All rights reserved
+  </div>
+
+</footer>
+
+
+  <script src="back-to-top.js"></script>
+</body>
+</html>
